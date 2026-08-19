@@ -10,6 +10,7 @@ from PIL import Image
 from win32_setctime import setctime
 import time
 import re
+import shutil
 import pillow_heif
 
 # Register HEIF opener to allow reading and writing Apple HEIC/HEIF files
@@ -511,7 +512,7 @@ class ImageResizerApp:
                         if exif_data: kwargs['exif'] = exif_data
                         if icc_profile: kwargs['icc_profile'] = icc_profile
 
-                        if image_fmt_str == "HEIF":
+                        if image_fmt_str in ("HEIC", "HEIF"):
                             resized_img.save(save_path, "HEIF", **kwargs)
                         else:
                             kwargs['optimize'] = True
