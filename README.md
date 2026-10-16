@@ -17,9 +17,9 @@
     <br />
     <a href="#usage">View Usage</a>
     ·
-    <a href="https://github.com/mbpitaly/media-resizer/issues/new?labels=bug&template=bug_report.md">Report Bug</a>
+    <a href="https://github.com/matteobarni/media-resizer/issues/new?labels=bug&template=bug_report.md">Report Bug</a>
     ·
-    <a href="https://github.com/mbpitaly/media-resizer/issues/new?labels=enhancement&template=feature_request.md">Request Feature</a>
+    <a href="https://github.com/matteobarni/media-resizer/issues/new?labels=enhancement&template=feature_request.md">Request Feature</a>
   </p>
 </div>
 
@@ -111,13 +111,13 @@ It was built by Matteo Barni (2026) to make resizing fast and fully autonomous: 
 
 **Option A — installer (Windows)**
 
-Download `MBPs_Media_Resizer_Setup.exe` from the [Releases](https://github.com/mbpitaly/media-resizer/releases) page and run it. The installer bundles **ffmpeg**, so video mode works out of the box — no separate ffmpeg install needed.
+Download `MBPs_Media_Resizer_Setup.exe` from the [Releases](https://github.com/matteobarni/media-resizer/releases) page and run it. The installer bundles **ffmpeg**, so video mode works out of the box — no separate ffmpeg install needed.
 
 **Option B — from source**
 
 ```sh
 # 1. Clone
-git clone https://github.com/mbpitaly/media-resizer.git
+git clone https://github.com/matteobarni/media-resizer.git
 cd media-resizer
 
 # 2. Install the runtime dependencies
@@ -199,7 +199,7 @@ Contributions are what make the open-source community such an amazing place. Any
 4. Push to the Branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
-Please use the [issue templates](https://github.com/mbpitaly/media-resizer/issues/new/choose) for bugs and feature requests, and check [CHANGELOG.md](CHANGELOG.md) before opening PRs.
+Please use the [issue templates](https://github.com/matteobarni/media-resizer/issues/new/choose) for bugs and feature requests, and check [CHANGELOG.md](CHANGELOG.md) before opening PRs.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
