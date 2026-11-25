@@ -38,6 +38,7 @@
     <li><a href="#usage">Usage</a></li>
     <li><a href="#building-from-source">Building From Source</a></li>
     <li><a href="#project-layout">Project Layout</a></li>
+    <li><a href="#authors">Authors</a></li>
     <li><a href="#contributing">Contributing</a></li>
     <li><a href="#license">License</a></li>
     <li><a href="#acknowledgments">Acknowledgments</a></li>
@@ -52,7 +53,7 @@ MBP's Media Resizer is a single-file tkinter GUI that shrinks batches of photos 
 - **Image Mode** — re-encode to a target megapixel count with a chosen JPEG quality and output format, while preserving the EXIF and ICC profile.
 - **Video Mode** — downscale to a target resolution using a quality-driven bitrate, with H.264 or H.265 encoding via ffmpeg and metadata cloned from the source.
 
-It was built by Matteo Barni (2026) to make resizing fast and fully autonomous: pick files, pick a target, start, done.
+It was built by Matteo Barni with Layla, his Internal AI Agent (2026), to make resizing fast and fully autonomous: pick files, pick a target, start, done.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -185,6 +186,16 @@ media-resizer/
 ├── LICENSE                  # MIT
 └── README.md
 ```
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+<!-- AUTHORS -->
+## Authors
+
+- **Matteo Barni** ([@matteobarni](https://github.com/matteobarni)) — idea, design and direction: what the app does, how it looks, what ships.
+- **Layla** ([@layla-matteobarni](https://github.com/layla-matteobarni)) — Matteo's Internal AI Agent: writes, tests and maintains the code.
+
+From November 2026 every commit is authored by Layla and co-authored by Matteo, so the history shows both.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
